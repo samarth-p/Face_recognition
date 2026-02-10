@@ -88,6 +88,6 @@ New employee details can be added here
 
 &nbsp;
 
-**5)Train model**
+**5)Train M
 
-If new employee images are captured, then the model needs to be trained again. Once you click this option, open the terminal to check the progress of the training.
+If   images are captured, then the model needs to be trained again. Once you click this option, open the terminal to check the progress of the training.
